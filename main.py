@@ -131,14 +131,10 @@ while running:
         bg2_pos.x = bg1_pos.x + 500
     
     
-
-  
-
     screen.blit(score_surf, score_rect)
     
     
     
-    pygame.draw.rect(screen, "black", birb_rect, 1)
 
 
     # print(f"{birb_pos} || falling velocity = {birb_falling_velocity}")
